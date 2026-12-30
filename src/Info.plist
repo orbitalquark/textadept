@@ -33,6 +33,8 @@
 				<string>com.textadept.apdl-source</string>
 				<string>com.textadept.apl-source</string>
 				<string>com.textadept.applescript-source</string>
+				<string>com.textadept.arduino-source</string>
+				<string>com.textadept.asciidoc-source</string>
 				<string>com.textadept.asm-source</string>
 				<string>com.textadept.asp-source</string>
 				<string>com.textadept.autohotkey-source</string>
@@ -41,6 +43,7 @@
 				<string>com.textadept.batch-source</string>
 				<string>com.textadept.bibtex-source</string>
 				<string>com.textadept.boo-source</string>
+				<string>com.textadept.cangjie-source</string>
 				<string>com.textadept.csharp-source</string>
 				<string>com.textadept.c-source</string>
 				<string>com.textadept.cpp-source</string>
@@ -70,6 +73,7 @@
 				<string>com.textadept.forth-source</string>
 				<string>com.textadept.fortran-source</string>
 				<string>com.textadept.fstab-source</string>
+				<string>com.textadept.futhark-source</string>
 				<string>com.textadept.gap-source</string>
 				<string>com.textadept.gemini-source</string>
 				<string>com.textadept.gettext-source</string>
@@ -88,6 +92,7 @@
 				<string>com.textadept.inform-source</string>
 				<string>com.textadept.ini-source</string>
 				<string>com.textadept.io_lang-source</string>
+				<string>com.textadept.janet-source</string>
 				<string>com.textadept.java-source</string>
 				<string>com.textadept.javascript-source</string>
 				<string>com.textadept.jq-source</string>
@@ -115,6 +120,7 @@
 				<string>com.textadept.objeck-source</string>
 				<string>com.textadept.objective_c-source</string>
 				<string>com.textadept.caml-source</string>
+				<string>com.textadept.odin-source</string>
 				<string>com.textadept.org-source</string>
 				<string>com.textadept.pascal-source</string>
 				<string>com.textadept.perl-source</string>
@@ -149,10 +155,12 @@
 				<string>com.textadept.snobol4-source</string>
 				<string>com.textadept.spin-source</string>
 				<string>com.textadept.sql-source</string>
+				<string>com.textadept.swift-source</string>
 				<string>com.textadept.systemd-source</string>
 				<string>com.textadept.taskpaper-source</string>
 				<string>com.textadept.tcl-source</string>
 				<string>com.textadept.texinfo-source</string>
+				<string>com.textadept.todotxt-source</string>
 				<string>com.textadept.toml-source</string>
 				<string>com.textadept.troff-source</string>
 				<string>com.textadept.txt2tags-source</string>
@@ -322,6 +330,40 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>ino</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>arduino source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.arduino-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>adoc</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>asciidoc source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.asciidoc-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
 					<string>asm</string>
 					<string>ASM</string>
 					<string>s</string>
@@ -465,6 +507,23 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>cj</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>cangjie source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.cangjie-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
 					<string>cs</string>
 				</array>
 			</dict>
@@ -505,6 +564,7 @@
 					<string>cxx</string>
 					<string>c++</string>
 					<string>h</string>
+					<string>H</string>
 					<string>hh</string>
 					<string>hpp</string>
 					<string>hxx</string>
@@ -562,6 +622,7 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>CMakeLists.txt</string>
 					<string>cmake</string>
 					<string>cmake.in</string>
 					<string>ctest</string>
@@ -705,6 +766,7 @@
 				<array>
 					<string>diff</string>
 					<string>patch</string>
+					<string>rej</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -978,6 +1040,23 @@
 			<string>fstab source</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.textadept.fstab-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>fut</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>futhark source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.futhark-source</string>
 			<key>UTTypeConformsTo</key>
 			<array>
 				<string>public.source-code</string>
@@ -1310,6 +1389,23 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>janet</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>janet source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.janet-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
 					<string>bsh</string>
 					<string>java</string>
 				</array>
@@ -1328,8 +1424,10 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>cjs</string>
 					<string>js</string>
 					<string>jsfl</string>
+					<string>mjs</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -1565,6 +1663,7 @@
 					<string>mak</string>
 					<string>makefile</string>
 					<string>Makefile</string>
+					<string>mk</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -1582,6 +1681,7 @@
 				<key>public.filename-extension</key>
 				<array>
 					<string>md</string>
+					<string>markdown</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -1795,6 +1895,23 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>odin</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>odin source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.odin-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
 					<string>org</string>
 				</array>
 			</dict>
@@ -1816,6 +1933,7 @@
 					<string>dpr</string>
 					<string>p</string>
 					<string>pas</string>
+					<string>pp</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -1835,6 +1953,7 @@
 					<string>al</string>
 					<string>perl</string>
 					<string>pl</string>
+					<string>PL</string>
 					<string>pm</string>
 					<string>pod</string>
 				</array>
@@ -1962,6 +2081,7 @@
 				<key>public.filename-extension</key>
 				<array>
 					<string>ps1</string>
+					<string>psm1</string>
 				</array>
 			</dict>
 			<key>UTTypeDescription</key>
@@ -2049,6 +2169,7 @@
 				<array>
 					<string>sc</string>
 					<string>py</string>
+					<string>pyi</string>
 					<string>pyw</string>
 				</array>
 			</dict>
@@ -2416,6 +2537,23 @@
 			<dict>
 				<key>public.filename-extension</key>
 				<array>
+					<string>swift</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>swift source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.swift-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
 					<string>automount</string>
 					<string>device</string>
 					<string>mount</string>
@@ -2485,6 +2623,26 @@
 			<string>texinfo source</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.textadept.texinfo-source</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.source-code</string>
+			</array>
+		</dict>
+		<dict>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>todo.txt</string>
+					<string>Todo.txt</string>
+					<string>done.txt</string>
+					<string>Done.txt</string>
+				</array>
+			</dict>
+			<key>UTTypeDescription</key>
+			<string>todotxt source</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.textadept.todotxt-source</string>
 			<key>UTTypeConformsTo</key>
 			<array>
 				<string>public.source-code</string>
@@ -2801,9 +2959,9 @@
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleVersion</key>
-	<string>13.1</string>
+	<string>13.2</string>
 	<key>CFBundleShortVersionString</key>
-	<string>13.1</string>
+	<string>13.2</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
 </dict>

@@ -58,7 +58,7 @@ and a Qt runtime is distributed with Windows and macOS builds.
 You can download pre-built binaries for various platforms, as well as source code from the
 links below.
 
-Stable Release<br/>(13.1) | Unstable Release<br/>(N/A) | Experimental<br/>nightly build
+Stable Release<br/>(13.2) | Unstable Release<br/>(N/A) | Experimental<br/>nightly build
 -|-|-
 [Windows][stable win] |  | [Windows][nightly win]
 [macOS][stable mac] |  | [macOS][nightly mac]
@@ -70,12 +70,12 @@ A list of all released versions is [here][all versions] along with their release
 
 **macOS Note:** all pre-built binaries are for Apple Silicon only.
 
-[stable win]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.win.zip
-[stable mac]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.macOS.zip
-[stable linux]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.linux.tgz
-[stable arm]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.linux.arm.tgz
-[stable modules]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.modules.zip
-[stable source]: https://github.com/orbitalquark/textadept/archive/refs/tags/textadept_13.1.zip
+[stable win]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.win.zip
+[stable mac]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.macOS.zip
+[stable linux]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.linux.tgz
+[stable arm]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.linux.arm.tgz
+[stable modules]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.modules.zip
+[stable source]: https://github.com/orbitalquark/textadept/archive/refs/tags/textadept_13.2.zip
 [nightly win]: https://github.com/orbitalquark/textadept/releases/download/textadept_nightly/textadept_nightly.win.zip
 [nightly mac]: https://github.com/orbitalquark/textadept/releases/download/textadept_nightly/textadept_nightly.macOS.zip
 [nightly linux]: https://github.com/orbitalquark/textadept/releases/download/textadept_nightly/textadept_nightly.linux.tgz

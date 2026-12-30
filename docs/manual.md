@@ -1,4 +1,4 @@
-# Textadept 13.1 Manual
+# Textadept 13.2 Manual
 
 **Contents**
 

@@ -148,9 +148,9 @@ xml[#xml + 1] = [[
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleVersion</key>
-	<string>12.7beta</string>
+	<string>13.2</string>
 	<key>CFBundleShortVersionString</key>
-	<string>12.7 beta</string>
+	<string>13.2</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
 </dict>
