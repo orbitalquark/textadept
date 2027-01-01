@@ -2,6 +2,36 @@
 
 [Atom Feed](https://github.com/orbitalquark/textadept/releases.atom)
 
+## 13.2 (01 Jan 2027)
+
+- [Textadept 13.2 -- Windows][]
+- [Textadept 13.2 -- macOS 13+][]
+- [Textadept 13.2 -- Linux][]
+- [Textadept 13.2 -- Linux ARM][]
+- [Textadept 13.2 -- Modules][]
+
+Bugfixes:
+
+- Fixed referencing built-in lexer substyle names.
+- Scintilla: fix crash on macOS when scrolling before buffer start.
+- Scintilla: fix paste into virtual space with multiple selections.
+
+Changes:
+
+- Require C++20 compiler when building.
+- Updated Japanese translation.
+- Updated Markdown lexer to highlight target definitions.
+- Added support for Futhark.
+- Updated Zig lexer to support multi-line strings.
+- Updated to [Scintilla][] 5.7.0.
+
+[Textadept 13.2 -- Windows]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.win.zip
+[Textadept 13.2 -- macOS 13+]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.macOS.zip
+[Textadept 13.2 -- Linux]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.linux.tgz
+[Textadept 13.2 -- Linux ARM]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.linux.arm.tgz
+[Textadept 13.2 -- Modules]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.2/textadept_13.2.modules.zip
+[Scintilla]: https://scintilla.org
+
 ## 13.1 (01 Nov 2026)
 
 - [Textadept 13.1 -- Windows][]
@@ -38,7 +68,6 @@ Changes:
 [Textadept 13.1 -- Linux ARM]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.linux.arm.tgz
 [Textadept 13.1 -- Modules]: https://github.com/orbitalquark/textadept/releases/download/textadept_13.1/textadept_13.1.modules.zip
 [Scintilla]: https://scintilla.org
-[Lua]: https://lua.org
 
 ## 13.1 beta (01 Sep 2026)
 
